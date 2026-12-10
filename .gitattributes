@@ -1,0 +1,2 @@
+# Lưu tệp đúng từng byte như bản đã nghiệm thu (không đổi CRLF/LF): bản build assets/dist/*.js và *.js.gz phải khớp nhau.
+* -text

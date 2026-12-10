@@ -1,0 +1,39 @@
+# GreenSink 3D – Nhóm 9 UEH · .gitignore cho repo PUBLIC
+# Chỉ chặn khỏi Git, KHÔNG xóa trên ổ đĩa. Giữ lại assets/dist/ và assets/models/*.glb để clone về chạy ngay trên XAMPP (không cần Node.js).
+
+# --- Nội bộ / công cụ ---
+CLAUDE.md
+.claude/
+.agents/
+.vscode/
+.idea/
+
+# --- Phụ thuộc & bộ đệm build ---
+frontend/node_modules/
+node_modules/
+.vite/
+__pycache__/
+*.pyc
+
+# --- Đầu ra bàn giao & ảnh nghiệm thu tạm ---
+dist_handover/
+tests/preview_*/
+scripts/shoot-batch*.mjs
+scripts/shoot-polish.mjs
+scripts/shoot-preview.mjs
+
+# --- Dữ liệu gốc / riêng tư ---
+database/*.zip
+inputs/
+_backup_*/
+# Mật khẩu demo cục bộ: sao chép scripts/setup.env.example.php → scripts/setup.env.php rồi điền.
+scripts/setup.env.php
+# CSDL xuất có tài khoản & đơn hàng thật của thành viên (email, SĐT, địa chỉ) → không đưa lên repo public.
+# Dựng lại dữ liệu bằng scripts/seed.php --images + scripts/seed-demo.php, hoặc dùng bản trong gói bàn giao.
+database/greensink.sql
+
+# --- Nhật ký & rác hệ điều hành ---
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
