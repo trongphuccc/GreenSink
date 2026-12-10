@@ -1,0 +1,50 @@
+﻿[
+    {
+        "page":  "home",
+        "url":  "http://localhost/greensink/",
+        "run":  3,
+        "score":  98,
+        "lcp_s":  2.11,
+        "fcp_s":  1.80,
+        "cls":  0,
+        "tbt_ms":  0,
+        "lcp_element":  "section.gs-hero \u003e figure.gs-scene \u003e div.gs-scene__rig \u003e img.gs-scene__obj",
+        "lighthouse":  "13.7.0",
+        "form":  "mobile",
+        "throttling":  "simulate",
+        "report":  "tests/perf/home-3.report.json",
+        "pass":  true
+    },
+    {
+        "page":  "category",
+        "url":  "http://localhost/greensink/danh-muc/bon-cau/",
+        "run":  2,
+        "score":  98,
+        "lcp_s":  2.03,
+        "fcp_s":  1.95,
+        "cls":  0,
+        "tbt_ms":  0,
+        "lcp_element":  "ul.products \u003e li.product \u003e a.woocommerce-LoopProduct-link \u003e img.attachment-woocommerce_thumbnail",
+        "lighthouse":  "13.7.0",
+        "form":  "mobile",
+        "throttling":  "simulate",
+        "report":  "tests/perf/category-2.report.json",
+        "pass":  true
+    },
+    {
+        "page":  "product",
+        "url":  "http://localhost/greensink/san-pham/bon-cau-mot-khoi-toto-gs-bc101/",
+        "run":  3,
+        "score":  97,
+        "lcp_s":  2.11,
+        "fcp_s":  1.95,
+        "cls":  0,
+        "tbt_ms":  0,
+        "lcp_element":  "div#product-14 \u003e figure.gs-scope \u003e div#gs-studio-view \u003e img.gs-studio__poster",
+        "lighthouse":  "13.7.0",
+        "form":  "mobile",
+        "throttling":  "simulate",
+        "report":  "tests/perf/product-3.report.json",
+        "pass":  true
+    }
+]
