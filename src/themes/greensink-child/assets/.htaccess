@@ -1,0 +1,26 @@
+# GreenSink: trả bản nén sẵn dist/*.js.gz, dist/*.css.gz (do vite build sinh) khi trình duyệt nhận gzip.
+# Chỉ cần mod_rewrite + mod_headers (bật sẵn trên XAMPP; mod_deflate mặc định tắt).
+<IfModule mod_rewrite.c>
+<IfModule mod_headers.c>
+RewriteEngine On
+RewriteCond %{HTTP:Accept-Encoding} gzip
+RewriteCond %{REQUEST_FILENAME}.gz -f
+RewriteRule ^(dist/.+\.(?:js|css))$ $1.gz [L]
+RemoveType .gz
+RemoveEncoding .gz
+<FilesMatch "\.js\.gz$">
+  ForceType text/javascript
+  Header set Content-Encoding gzip
+</FilesMatch>
+<FilesMatch "\.css\.gz$">
+  ForceType text/css
+  Header set Content-Encoding gzip
+</FilesMatch>
+<FilesMatch "\.(js|css)(\.gz)?$">
+  Header append Vary Accept-Encoding
+</FilesMatch>
+</IfModule>
+</IfModule>
+
+# Đợt 6: mô hình 3D thật (.glb) lưu cục bộ trong assets/models/.
+AddType model/gltf-binary .glb

@@ -1,0 +1,18 @@
+# Chú thích ảnh minh chứng – mục 15.4
+
+Bộ ảnh chụp ngày 10/12/2026 (bản chốt cuối Đợt 7) trên bản chạy cục bộ `http://localhost/greensink/` (XAMPP), desktop 1440 px và di động 390 px. Dữ liệu khách hàng, đơn hàng và lịch hẹn trong ảnh đều là dữ liệu giả lập theo quy ước mục 11.5. Tái lập: `C:\xampp\php\php.exe scripts\seed-demo.php` rồi `node scripts\shoot-15-4.mjs`.
+
+Bản chốt 3D: **6 tệp `.glb` CC0** (`bon-cau`, `bon-cau-treo-tuong`, `lavabo`, `sen-cay`, `voi-lavabo-cao`, `voi-bep`) phục vụ **9 SKU có 3D**; **17 SKU còn lại** chỉ hiển thị ảnh thật kèm Lightbox phóng to (`<dialog>` gốc), không dùng mô hình lệch dáng.
+
+| Tệp | Chú thích |
+|---|---|
+| `01a-trang-chu-hero.png` | Hình 15.x – Màn hình đầu trang chủ trên nền trắng: tiêu đề, ô tìm kiếm và nút đặt lịch bên trái; bên phải là sân khấu dựng bằng ảnh thật của bồn cầu GS-BC101 với ba thẻ thông số (690 × 370 × 760 mm, Xả xoáy êm, Men chống bám) nổi ở các độ sâu khác nhau. Ảnh Hero là phần tử LCP; mô hình Three.js chỉ tải khi khách bấm "Xem 3D 360°". |
+| `01b-trang-chu-tron-bo-showroom.png` | Hình 15.x – Khối "Trọn bộ": ảnh không gian phòng tắm thật với 4 thẻ ảnh thật của mẫu tiêu biểu (bồn cầu, lavabo, sen cây, bộ phụ kiện) và sổ dự toán cộng dồn giá lấy trực tiếp từ cửa hàng (Tạm tính 35.050.000 ₫). Bên dưới là khối Showroom nền sáng với trạng thái mở cửa, giờ mở cửa và lưới khung giờ tư vấn còn trống trong ngày. |
+| `02-danh-muc-bo-loc.png` | Hình 15.x – Danh mục Bồn cầu: dải đầu trang 4 cột (Giá · Mẫu tiêu biểu · Hoàn thiện · Còn hàng), khối lọc AJAX 3 nhóm (Thương hiệu, Khoảng giá, Tình trạng) và lưới thẻ sản phẩm ảnh thật. Sản phẩm có mô hình 3D mang huy hiệu `3D 360°`; các mẫu khác (vd GS-BC420, GS-BC701) chỉ có ảnh thật. Bộ lọc cập nhật danh sách mà không tải lại trang và hiện các thẻ lọc đang áp dụng. |
+| `03a-chi-tiet-anh-that.png` | Hình 15.x – Trang chi tiết GS-BC101 ở tab mặc định "Ảnh sản phẩm": ảnh thật là phần tử LCP, nút "Phóng to" mở Lightbox, kèm giá theo màu hoàn thiện, kích thước mm và tồn kho. |
+| `03b-chi-tiet-3d-mo-nap.png` | Hình 15.x – Cũng sản phẩm đó ở tab "Mô hình 3D 360°": mô hình `.glb` CC0 đại diện theo chủng loại (không phải bản dựng chi tiết của đúng mã), nắp mở 82° quanh bản lề thật, dựng gọn trước két nước, không đâm xuyên két; khung kích thước 690 × 370 × 760 mm đặt ngoài vật thể, thu phóng đúng thông số WooCommerce. |
+| `04-gio-hang-minicart.png` | Hình 15.x – Ngăn giỏ hàng (Mini-Cart Drawer) mở ngay khi thêm sản phẩm: chỉnh số lượng, xóa món và xem tạm tính mà không rời trang. |
+| `05-thanh-toan-4-cong.png` | Hình 15.x – Trang thanh toán gọn theo địa chỉ Việt Nam (bỏ Tên công ty và Mã bưu điện), 4 phương thức (chuyển khoản, COD, VNPAY Sandbox, MoMo Sandbox) và ô bắt buộc đồng ý xử lý dữ liệu cá nhân trước khi đặt hàng. |
+| `06-dat-lich-chatbot.png` | Hình 15.x – Trang đặt lịch 2 cột: lưới ngày và khung giờ hiện số chỗ còn lại (tối đa 2 khách/khung, khóa khung chưa đủ 2 giờ báo trước), cột phải tóm tắt lịch hẹn. Trợ lý chatbot cục bộ (nút xanh `#1F4E46`) trả lời bằng thẻ sản phẩm có giá và tồn kho thật. |
+| `07-quan-tri-tong-quan-lich-hen.png` | Hình 15.x – GreenSink › Tổng quan ngày 10/12/2026 với 4 chỉ số vận hành (2 lịch hôm nay, 2 lịch chờ xác nhận, 1 đơn chờ đối soát chuyển khoản, 11 sản phẩm sắp hết hàng) và câu hỏi chatbot chưa trả lời được; bên dưới là danh sách Lịch hẹn có bộ lọc, trạng thái và nhân viên phụ trách. |
+| `08-mobile-390px.png` | Hình 15.x – Giao diện di động 390 px: màn hình đầu trang chủ, lưới sản phẩm 2 cột của danh mục Lavabo (GS-LV110 có huy hiệu `3D 360°`, các mẫu khác dùng ảnh thật) và footer nền xanh lục `#163832` xếp 2 cột. Cả 5 trang chính không bị cuộn ngang. |
